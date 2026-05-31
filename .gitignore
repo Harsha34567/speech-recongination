@@ -1,0 +1,43 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables and secrets
+.env
+.env.*
+secrets.json
+credentials.json
+
+# Dataset and model artifacts
+dataset/
+logs/
+saved_models/
+*.h5
+*.keras
+*.tflite
+*.zip
+*.tar.gz
+*.tar
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Platform files
+.DS_Store
+Thumbs.db
+
+# Temporary and cache files
+*.log
+*.tmp
+temp/
+uploads/
+.ipynb_checkpoints/
+pytest_cache/
+coverage/
+htmlcov/
